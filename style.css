@@ -1,0 +1,382 @@
+/*      GLOBAL STYLE     */
+body {
+    margin: 0;
+    font-family: "Tajawal", sans-serif;
+    min-height: 100vh;   /* علشان الصفحة تمتد */
+    display: flex;
+    flex-direction: column;
+    background-color: #e5d6c9;
+    background-image: url("https://www.transparenttextures.com/patterns/subtle-grunge.png");
+    background-size: 350px;
+}
+
+
+/*        NAVBAR         */
+
+.navbar {
+    background: #bfa889;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.title {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.nav-right {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.login-btn {
+    background: #ffffff33;
+    padding: 5px 12px;
+    border-radius: 6px;
+    border: 1px solid #ffffff55;
+    color: white;
+    text-decoration: none;
+     font-size: 13px;
+}
+
+
+
+/*        HERO           */
+
+.hero {
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 40px;
+    padding: 0 15px;
+}
+
+.hero-main-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #3f332d;
+    margin: 0;
+}
+
+.hero-main-sub {
+    font-size: 17px;
+    color: #6a5a52;
+    margin-top: 8px;
+}
+
+.hero-start-btn {
+    margin-top: 18px;
+    background: white;
+    padding: 12px 26px;
+    border-radius: 10px;
+    border: 1px solid #d7c7b8;
+    color: #3f332d;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/*     VERIFY CARD       */
+
+/*     VERIFY CARD       */
+
+.verify-card {
+    width: 80%;
+    max-width: 350px;
+    margin: 20px auto;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 28px 25px;
+    text-align: center;
+    color: #4a3d35;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.15);
+    border: 1px solid #e7d9c7;
+    margin-bottom: 70px;
+
+}
+
+.verify-card * {
+    line-height: 1.5;
+}
+
+.verify-card h2 {
+    font-size: 20px;
+    margin: 0 0 10px 0;
+    color: #3f332d;
+}
+
+.desc {
+    color: #7a6a63;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.verify-card input {
+    width: 80%;           /* يصغر عرض المستطيل */
+    padding: 12px;        /* ارتفاع مناسب */
+    border-radius: 10px;
+    border: 1px solid #d6c6b9;
+    background: #faf7f3;
+    
+    display: block;       /* مهم علشان يثبت بالنص */
+    margin: 0 auto 14px;  /* يخليه بالنص ويضيف مسافة تحت */
+    
+    text-align: center;   /* الكتابة بالنص */
+    font-size: 15px;
+}
+
+
+
+
+.verify-card button {
+    width: 100%;
+    padding: 12px;
+    background: #bfa889;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 12px;
+    margin-bottom: 10px;
+}
+
+.verify-card button:hover {
+    background: #a98f72;
+}
+
+.footer-text {
+    font-size: 13px;
+    margin-top: 15px;
+    color: #7a6a63;
+}
+
+/* ----------- FOOTER ----------- */
+
+.footer {
+    background: #bfa889;
+    color: white;
+    text-align: center;
+    padding: 5px 10px;
+    border-top: 1px solid #e6d8c8;
+    margin-top: auto;   /* أهم سطر */
+}
+
+
+.footer-line {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.footer-contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.footer-contact img {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-contact a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.footer-rights {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/*      RESPONSIVE (TABLETS)     */
+
+@media (max-width: 992px) {
+    .hero-main-title {
+        font-size: 28px;
+    }
+}
+
+/*      RESPONSIVE (MOBILE)     */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .nav-right {
+        gap: 8px;
+    }
+
+    .hero-main-title {
+        font-size: 24px;
+    }
+
+    .hero-main-sub {
+        font-size: 15px;
+    }
+
+    .verify-card {
+        padding: 22px 20px;
+    }
+
+    .footer {
+        margin-top: 60px;
+    }
+}
+
+
+.login-card {
+    width: 70%;              /* ← صغرنا العرض */
+    max-width: 300px;        /* ← صغرنا الحجم الفعلي */
+    margin: 150px auto ;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 22px 20px;      /* ← قللنا الحشوة ليصير أرق */
+    text-align: center;
+    color: #4a3d35;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.15);
+    border: 1px solid #e7d9c7;
+}
+
+
+.login-card h2 {
+    font-size: 20px;           /* نفس حجم عنوان صفحة التحقق */
+    margin-bottom: 10px;
+    color: #3f332d;
+}
+
+.login-desc {
+    color: #7a6a63;
+    font-size: 14px;
+    margin-bottom: 18px;       /* مطابق للـ desc */
+}
+
+.login-card input {
+    width: 80%;            /* يصغّر المستطيل ويخليه مثل verify */
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d6c6b9;
+    background: #faf7f3;
+    margin: 0 auto 12px;   /* ← هذا أهم شيء يخليه بالنص */
+    display: block;        /* ← لازم عشان يثبت بالنص */
+    font-size: 15px;
+    text-align: center;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 12px;             /* نفس زر verify */
+    background: #bfa889;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-card button:hover {
+    background: #a98f72;
+}
+
+
+.register-card {
+    width: 70%;
+    max-width: 300px;
+    margin: 150px auto;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 22px 20px;
+    text-align: center;
+    color: #4a3d35;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.15);
+    border: 1px solid #e7d9c7;
+}
+
+.register-card h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #3f332d;
+}
+
+.register-desc {
+    font-size: 14px;
+    color: #7a6a63;
+    margin-bottom: 18px;
+}
+
+.register-card input {
+    width: 80%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d6c6b9;
+    background: #faf7f3;
+    margin: 0 auto 12px;
+    display: block;
+    font-size: 15px;
+    text-align: center;
+}
+
+.register-card button {
+    width: 100%;
+    padding: 12px;
+    background: #bfa889;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.register-card button:hover {
+    background: #a98f72;
+}
+
+.register-login-link {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.register-login-link a {
+    color: #bfa889;
+    text-decoration: none;
+    font-weight: 600;
+}
+.result-card {
+    width: 80%;
+    max-width: 350px;
+    margin: 120px auto;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 28px 25px;
+    text-align: center;
+    color: #4a3d35;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.15);
+    border: 1px solid #e7d9c7;
+}
+
+.result-card h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #3f332d;
+}
+
+.result-text {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #5b4e47;
+}
